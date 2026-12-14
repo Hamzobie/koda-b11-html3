@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <title>Survey Perokok</title>
+    <meta name="description" content="website survey tentang perokok">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <h2>Survey perokok</h2>
+    <hr>
+    <form>
+        <div>
+            <div><label for="nama">Siapa nama anda?</label></div>
+            <input type="text" name="nama" id="nama">
+        </div>
+        <div>
+            <div><label for="umur">Berapa umur anda?</label></div>
+            <input type="number" name="umur" id="umur">
+        </div>
+        <div>
+            <div><label>Apa jenis kelamin anda?</label></div>
+            <input type="radio" name="gender" id="genL" value="L"><label for="genL">Laki-laki</label>
+            <input type="radio" name="gender" id="genP" value="P"><label for="genP">Perempuan</label>
+        </div>
+        <div>
+            <div><label>Apakah anda perokok?</label></div>
+            <input type="radio" name="perokok" id="yes-perokok" value="y"><label for="yes-perokok">Ya</label>
+            <input type="radio" name="perokok" id="no-perokok" value="t"><label for="no-perokok">Tidak</label>
+        </div>
+        <div><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
+        <div>
+            <input type="checkbox" name="cigar" id="gugar" value="Gudang Garam Filter">
+            <label for="gugar">Gudang Garam Filter</label>
+        </div>
+        <div>
+            <input type="checkbox" name="cigar" id="ls" value="Lucky Strike">
+            <label for="ls">Lucky Strike</label>
+        </div>
+        <div>
+            <input type="checkbox" name="cigar" id="marbol" value="Marlboro">
+            <label for="marbol">Marlboro</label>
+        </div>
+        <div>
+            <input type="checkbox" name="cigar" id="esse" value="Esse">
+            <label for="esse">Esse</label>
+        </div>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
