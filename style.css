@@ -61,4 +61,35 @@ button{
     font-size: 14px;
 }
 
+.title{
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 50px;
+    border-radius: 10px;
+}
+
+table{
+    border-collapse: collapse;
+    border-radius: 10px;
+    border: 2px solid;
+    width: 90%;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+th,td{
+    border: 1px solid purple;
+    text-align: center;
+}
+td{
+    background-color: white;
+    height: 30px;
+}
+th{
+    color: white;
+    background-color: blueviolet;
+    width: 5%;
+}
+
+
 
