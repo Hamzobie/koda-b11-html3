@@ -12,5 +12,6 @@ after making that form i was task to slicing google form to make the form and th
 after we make the form now we made the table to contain 
 all the data that exist in the form. then there is dummy data of 10 people that fill the survey
 ![table](img/Screenshot%202026-12-15%20at%2009-35-04%20Data%20Survey%20Perokok.png)
+
 then we also make the table to matching the google form slicing. and there is the result
 ![table](img/Screenshot%202026-12-15%20at%2015-53-49%20Data%20Survey%20Perokok.png)
