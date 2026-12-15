@@ -2,48 +2,68 @@
 <html lang="id">
   <head>
     <title>Survey Perokok</title>
+    <link rel="stylesheet" href="style.css">
     <meta name="description" content="website survey tentang perokok">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
   </head>
   <body>
-    <h1>Survey perokok</h1>
-    <hr>
-    <form>
+    <div class="nav" >
         <div>
+            <h1>Survey Perokok</h1>
+            <hr>
+            <p>Survey untuk keperluan pendataan perokok</p>
+        </div>
+    </div>
+    <form>
+        <div class="text">
             <div><label for="nama">Siapa nama anda?</label></div>
             <input type="text" name="nama" id="nama" required>
         </div>
-        <div>
+        <div class="text">
             <div><label for="umur">Berapa umur anda?</label></div>
             <input type="number" name="umur" id="umur" required>
         </div>
-        <div>
-            <div><label>Apa jenis kelamin anda?</label></div>
-            <input type="radio" name="gender" id="genL" value="Laki-laki"><label for="genL">Laki-laki</label>
-            <input type="radio" name="gender" id="genP" value="Perempuan"><label for="genP">Perempuan</label>
+        <div class="radio">
+            <label>Apa jenis kelamin anda?</label>  
+            <div>
+                <input type="radio" name="gender" id="genL" value="Laki-laki">
+                <label for="genL">Laki-laki</label>
+            </div>
+            <div>
+                <input type="radio" name="gender" id="genP" value="Perempuan">
+                <label for="genP">Perempuan</label>
+            </div>
         </div>
-        <div>
-            <div><label>Apakah anda perokok?</label></div>
-            <input type="radio" name="perokok" id="yes-perokok" value="Ya"><label for="yes-perokok">Ya</label>
-            <input type="radio" name="perokok" id="no-perokok" value="Tidak"><label for="no-perokok">Tidak</label>
+        <div class="radio">
+            <label>Apakah anda perokok?</label>
+            <div>
+                <input type="radio" name="perokok" id="yes-perokok" value="Ya">
+                <label for="yes-perokok">Ya</label>
+            </div>
+            <div>
+                <input type="radio" name="perokok" id="no-perokok" value="Tidak">
+                <label for="no-perokok">Tidak</label>
+            </div>
         </div>
-        <div><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
-        <div>
-            <input type="checkbox" name="cigar" id="gugar" value="V">
-            <label for="gugar">Gudang Garam Filter</label>
-        </div>
-        <div>
-            <input type="checkbox" name="cigar" id="ls" value="V">
-            <label for="ls">Lucky Strike</label>
-        </div>
-        <div>
-            <input type="checkbox" name="cigar" id="marbol" value="V">
-            <label for="marbol">Marlboro</label>
-        </div>
-        <div>
-            <input type="checkbox" name="cigar" id="esse" value="V">
-            <label for="esse">Esse</label>
+        <div class="checkbox">
+            <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
+            <div>
+                <input type="checkbox" name="cigar" id="gugar" value="V">
+                <label for="gugar">Gudang Garam Filter</label>
+            </div>
+            <div>
+                <input type="checkbox" name="cigar" id="ls" value="V">
+                <label for="ls">Lucky Strike</label>
+            </div>
+            <div>
+                <input type="checkbox" name="cigar" id="marbol" value="V">
+                <label for="marbol">Marlboro</label>
+            </div>
+            <div>
+                <input type="checkbox" name="cigar" id="esse" value="V">
+                <label for="esse">Esse</label>
+            </div>
         </div>
         <button type="submit">Submit</button>
         <button type="reset">Reset</button>

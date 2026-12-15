@@ -1,0 +1,64 @@
+body{
+    background-color: rgb(227, 197, 255);
+    margin: 5%;
+}
+.nav {
+    padding: 5px 0px 0px 0px;
+    background-color: blueviolet;
+    border-radius: 5px;
+}
+.nav > div {
+    border-radius: 5px;
+    background-color: white;
+    padding: 15px 20px 10px 20px;
+}
+.text{
+    padding: 30px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background-color: white;
+    font-size: large;
+    font-weight: 400;
+}
+.text > input {
+    border: 0px;
+    margin: 2%;
+    border-bottom: 2px solid purple;
+    width: 90%;
+}
+.radio {
+    padding: 30px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background-color: white;
+    font-size: large;
+    font-weight: 400;
+}
+.radio>input{
+    margin-top: 4px;
+}
+
+.checkbox {
+    padding: 30px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background-color: white;
+    font-size: large;
+    font-weight: 400;
+}
+.checkbox>input{
+    margin-top: 4px;
+}
+
+button{
+    background: none;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 5px 10px 0px;
+    background-color: blueviolet;
+    color: white;
+    font-size: 14px;
+}
+
+
